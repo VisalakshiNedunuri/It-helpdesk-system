@@ -1,4 +1,3 @@
-
 package com.helpdesk.ithelpdesk.auth;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
